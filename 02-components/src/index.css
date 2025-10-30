@@ -1,0 +1,26 @@
+
+.cardParent{
+justify-content: space-between;
+align-items: center;
+display: inline;
+
+}
+
+.card{
+  
+
+  background-color: peru;
+  padding: 20px;
+  margin: 5px;
+  width: 25%;
+
+}
+
+
+.nav{
+
+  background-color: black;
+  padding: 20px;
+  margin: 5px;
+  color: white;
+}
